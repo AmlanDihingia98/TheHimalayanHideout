@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  /* Nature/Forest Palette */
-  --primary: #0f2e23; /* Deep Forest Green */
-  --primary-foreground: #e2e8f0;
+  /* Bob Marley / Rasta Theme Palette */
+  --background: #0a0a0a; /* Very dark off-black */
+  --foreground: #f0f0f0; /* Off-white for readability */
+
+  --primary: #d32f2f; /* Rasta Red */
+  --primary-foreground: #ffffff;
   
-  --secondary: #d4af37; /* Warm Gold */
-  --secondary-foreground: #0f2e23;
+  --secondary: #fbc02d; /* Rasta Yellow/Gold */
+  --secondary-foreground: #0a0a0a;
 
-  --accent: #d4af37;
-  --accent-foreground: #0f2e23;
+  --accent: #388e3c; /* Rasta Green */
+  --accent-foreground: #ffffff;
 
-  --background: #05100c; /* Very dark green/black for immersive feel */
-  --foreground: #f8fafc;
+  --muted: #262626; /* Dark gray */
+  --muted-foreground: #a3a3a3;
 
-  --muted: #1e293b;
-  --muted-foreground: #94a3b8;
+  --card: rgba(38, 38, 38, 0.4); /* Glass effect base */
+  --card-foreground: #f0f0f0;
 
-  --card: rgba(15, 46, 35, 0.6); /* Glass effect base */
-  --card-foreground: #f8fafc;
-
-  --border: rgba(212, 175, 55, 0.2); /* Subtle gold border */
+  --border: rgba(255, 255, 255, 0.1); 
 }
 
 @theme inline {
@@ -50,14 +50,27 @@ body {
 
 /* Custom Utilities */
 .glass-panel {
-  background: rgba(15, 46, 35, 0.4);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
-.text-gold-gradient {
-  background: linear-gradient(to right, #d4af37, #fcd34d);
+.text-rasta-gradient {
+  background: linear-gradient(to right, #d32f2f, #fbc02d, #388e3c);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+.bg-rasta-gradient {
+  background: linear-gradient(to right, #d32f2f, #fbc02d, #388e3c);
+}
+
+.glass-nav {
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }

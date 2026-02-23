@@ -10,7 +10,7 @@ export default function Hero() {
             {/* Background Image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/images/hero-bg.jpg"
+                    src="/images/hero-bg-new.png"
                     alt="The Himalayan Hideout Landscape"
                     fill
                     className="object-cover brightness-50"
@@ -27,24 +27,18 @@ export default function Hero() {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="space-y-6"
                 >
-                    <span className="inline-block py-1 px-3 rounded-full bg-accent/20 border border-accent/30 text-accent text-sm tracking-widest font-semibold uppercase backdrop-blur-md">
+                    <span className="inline-block py-1 px-3 rounded-full bg-primary/20 border border-primary/30 text-primary text-sm tracking-widest font-semibold uppercase backdrop-blur-md">
                         Coming Soon to Kasol
                     </span>
 
                     <h1 className="text-5xl md:text-7xl lg:text-8xl font-heading font-bold text-white tracking-tight drop-shadow-2xl">
                         The Himalayan <br />
-                        <span className="text-gold-gradient">Hideout</span>
+                        <span className="text-rasta-gradient drop-shadow-md">Hideout</span>
                     </h1>
 
                     <p className="max-w-xl mx-auto text-lg md:text-xl text-gray-200 font-light leading-relaxed">
                         Where nature sleeps by day and beats by night. Experience the ultimate luxury escape in the heart of the Parvati Valley.
                     </p>
-
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
-                        <Button size="lg" variant="gold" className="text-base px-8 h-12">
-                            Join the Waitlist
-                        </Button>
-                    </div>
                 </motion.div>
             </div>
         </section>

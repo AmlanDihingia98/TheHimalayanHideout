@@ -1,22 +1,11 @@
 import type { Metadata } from "next";
-// import { Inter, Outfit } from "next/font/google"; // Temporarily disabled due to build error
 import "./globals.css";
-
-/*
-const outfit = Outfit({
-  variable: "--font-outfit",
-  subsets: ["latin"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
-*/
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
-  title: "The Himalayan Hideout | Coming Soon",
-  description: "A luxury resort in Kasol offering rooms, cottages, tents, and unforgettable experiences.",
+  title: "The Himalayan Hideout | Kasol, Parvati Valley",
+  description: "A luxury resort in Kasol offering rooms, cottages, tents, and unforgettable experiences with a vibrant Bob Marley theme.",
 };
 
 export default function RootLayout({
@@ -25,11 +14,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="scroll-smooth">
       <body
         className={`antialiased bg-background text-foreground font-sans`}
       >
+        <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );

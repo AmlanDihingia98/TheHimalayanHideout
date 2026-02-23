@@ -17,7 +17,7 @@ const buttonVariants = cva(
                     "bg-secondary text-secondary-foreground hover:bg-secondary/80",
                 ghost: "hover:bg-accent hover:text-accent-foreground",
                 link: "text-primary underline-offset-4 hover:underline",
-                gold: "bg-secondary text-secondary-foreground hover:bg-amber-400 font-bold tracking-wide shadow-lg shadow-amber-900/20",
+                rasta: "bg-secondary text-secondary-foreground hover:bg-yellow-500 font-bold tracking-wide shadow-lg shadow-yellow-900/20",
             },
             size: {
                 default: "h-10 px-4 py-2",
